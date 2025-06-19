@@ -1,0 +1,86 @@
+.pie-chart-container {
+    text-align: center;
+    padding: 30px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    animation: fadeIn 0.5s ease-in;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  .pie-chart-container h3 {
+    color: #4a5568;
+    margin-bottom: 15px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    font-weight: 500;
+  }
+  
+  .pie-chart-container p {
+    color: #718096;
+    font-style: italic;
+  }
+  
+  .custom-tooltip {
+    background-color: #fff;
+    border: 1px solid #e2e8f0;
+    padding: 10px;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .custom-tooltip p {
+    margin: 0;
+    color: #2d3748;
+    font-size: 14px;
+  }
+  
+  /* Styles pour la légende personnalisée */
+  .custom-legend {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+  
+  .legend-item {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+  }
+  
+  .legend-color {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 8px;
+  }
+  
+  .legend-text {
+    color: #2d3748;
+    font-weight: 500;
+  }
+  
+  @media (max-width: 480px) {
+    .legend-item {
+      font-size: 12px;
+    }
+  
+    .custom-legend {
+      gap: 10px;
+    }
+  }
